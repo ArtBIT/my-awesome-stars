@@ -35,7 +35,6 @@
 - [Lua](#lua)
 - [MATLAB](#matlab)
 - [Markdown](#markdown)
-- [Max](#max)
 - [Nemerle](#nemerle)
 - [Nunjucks](#nunjucks)
 - [Objective-C](#objective-c)
@@ -398,6 +397,7 @@
 - [denilsonsa/html5-knob](https://github.com/denilsonsa/html5-knob) - A rotary web input component
 - [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) - 🐧 A list of awesome Linux softwares
 - [jed/140bytes](https://github.com/jed/140bytes) - Once a tweet-sized, fork-to-play, community-curated collection of JavaScript.
+- [CNMAT/OSC](https://github.com/CNMAT/OSC) - OSC: Arduino and Teensy implementation of OSC encoding
 - [ml4a/ml4a.github.io](https://github.com/ml4a/ml4a.github.io) - machine learning for artists
 - [fiebrink1/wekinator](https://github.com/fiebrink1/wekinator) - The current version of the Wekinator. It used to be mini, now it's not, but it still lives here.
 - [triplefox/khaguide](https://github.com/triplefox/khaguide) - Tutorial for Kha Framework
@@ -802,10 +802,6 @@
 
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - Master programming by recreating your favorite technologies from scratch.
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr) - Collaborative cheatsheets for console commands 📚.
-
-## Max 
-
-- [CNMAT/OSC](https://github.com/CNMAT/OSC) - OSC: Arduino and Teensy implementation of OSC encoding
 
 ## Nemerle 
 
