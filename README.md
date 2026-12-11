@@ -721,7 +721,7 @@
 - [wagerfield/parallax](https://github.com/wagerfield/parallax) - Parallax Engine that reacts to the orientation of a smart device
 - [tutsplus/Dynamic-Sequential-Soundtracks-for-Games](https://github.com/tutsplus/Dynamic-Sequential-Soundtracks-for-Games) - 
 - [mikechambers/ExamplesByMesh](https://github.com/mikechambers/ExamplesByMesh) - Various examples and code created and shared by Mike Chambers
-- [phaserjs/phaser](https://github.com/phaserjs/phaser) - Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.
+- [phaserjs/phaser](https://github.com/phaserjs/phaser) - Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.
 - [shutterstock/rickshaw](https://github.com/shutterstock/rickshaw) - JavaScript toolkit for creating interactive real-time graphs
 - [kenkeiter/skeuocard](https://github.com/kenkeiter/skeuocard) - Skeuocard progressively enhances credit card inputs to provide a skeuomorphic interface.
 - [wootapa/watable](https://github.com/wootapa/watable) - A jQuery table plugin with sorting, paging, filtering.
