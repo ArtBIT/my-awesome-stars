@@ -265,6 +265,7 @@
 - [unreal-engine](#unreal-engine)
 - [vibe-coding](#vibe-coding)
 - [video](#video)
+- [video-generation](#video-generation)
 - [vim](#vim)
 - [virtual-reality](#virtual-reality)
 - [visualization](#visualization)
@@ -2155,6 +2156,7 @@
 
 ## others 
 
+- [luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill) - Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa
 - [GDQuest/krita-free-brushes](https://github.com/GDQuest/krita-free-brushes) - A collection of Free Krita brushes, by GDQuest, for concept artists, illustrators and game artists
 - [jorgetovar/engineer-learning-notes](https://github.com/jorgetovar/engineer-learning-notes) - 
 - [karpathy/micrograd](https://github.com/karpathy/micrograd) - A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API
@@ -2364,7 +2366,6 @@
 - [kkroening/ffmpeg-python](https://github.com/kkroening/ffmpeg-python) - Python bindings for FFmpeg - with complex filtering support
 - [Matthew-J-Spencer/Ultimate-2D-Controller](https://github.com/Matthew-J-Spencer/Ultimate-2D-Controller) - A great starting point for your 2D controller. Making use of all the hidden tricks like coyote, buffered actions, speedy apex, anti grav apex, etc
 - [sammachin/node-red-contrib-google-sheets](https://github.com/sammachin/node-red-contrib-google-sheets) - NodeRED Package for Google Sheets
-- [Tonyiyi/FollowYourPose](https://github.com/Tonyiyi/FollowYourPose) - [AAAI 2024] Follow-Your-Pose: This repo is the official implementation of "Follow-Your-Pose : Pose-Guided Text-to-Video Generation using Pose-Free Videos"
 - [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) - The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [sketchfab/blender-plugin](https://github.com/sketchfab/blender-plugin) - 
 - [jamriska/ebsynth](https://github.com/jamriska/ebsynth) - Fast Example-based Image Synthesis and Style Transfer
@@ -3596,6 +3597,11 @@
 
 - [0xS4N4TG/kinetograph](https://github.com/0xS4N4TG/kinetograph) - A blazingly fast programmatic video engine, made for agents.
 - [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - 🎥      Make videos programmatically with React
+
+## video-generation 
+
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+- [Tonyiyi/FollowYourPose](https://github.com/Tonyiyi/FollowYourPose) - [AAAI 2024] Follow-Your-Pose: This repo is the official implementation of "Follow-Your-Pose : Pose-Guided Text-to-Video Generation using Pose-Free Videos"
 
 ## vim 
 
